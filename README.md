@@ -33,6 +33,3 @@ Edit `SH2InteractiveMap/config.ini` to customize visible layers, collected displ
 
 ## Uninstallation
 Delete the `SH2InteractiveMap` folder from `...\ue4ss\Mods\`. No game files or save files are ever modified.
-
-## License
-MIT License ? see `LICENSE` for details.
